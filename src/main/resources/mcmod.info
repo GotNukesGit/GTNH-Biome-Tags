@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Shows the current biome's BiomeDictionary tags (HOT, WET, DEAD, ...) as a HUD overlay. Handy for CropsNH crop breeding in GTNH.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/GotNukesGit/GTNH-Biome-Tags",
+		"updateUrl": "",
+		"authorList": ["Shane"],
+		"credits": "",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
